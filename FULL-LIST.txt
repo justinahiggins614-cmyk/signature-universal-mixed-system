@@ -1,0 +1,21 @@
+UNIVERSAL MIXED SYSTEM FULL LIST — 20 records — OWN GAUNTLET
+UNI-universal-mix | Universal Mixed System | Universal Mix | simulator included
+UNI-solar-star-x-satellites | Universal Mixed System | Solar Star X Satellites | simulator included
+UNI-satellites-x-binary-amid | Universal Mixed System | Satellites X Binary Amid | simulator included
+UNI-binary-amid-x-portals | Universal Mixed System | Binary Amid X Portals | simulator included
+UNI-portals-x-light-bots | Universal Mixed System | Portals X Light Bots | simulator included
+UNI-light-bots-x-void-bots | Universal Mixed System | Light Bots X Void Bots | simulator included
+UNI-void-bots-x-nanoplasma | Universal Mixed System | Void Bots X Nanoplasma | simulator included
+UNI-nanoplasma-x-solar-star | Universal Mixed System | Nanoplasma X Solar Star | simulator included
+UNI-cosmic-genesis-x-all | Universal Mixed System | Cosmic Genesis X All | simulator included
+UNI-mixed-constellation | Universal Mixed System | Mixed Constellation | simulator included
+UNI-mixed-swarm | Universal Mixed System | Mixed Swarm | simulator included
+UNI-mixed-power | Universal Mixed System | Mixed Power | simulator included
+UNI-mixed-comms | Universal Mixed System | Mixed Comms | simulator included
+UNI-mixed-navigation | Universal Mixed System | Mixed Navigation | simulator included
+UNI-mixed-simulator | Universal Mixed System | Mixed Simulator | simulator included
+UNI-relations-between-all | Universal Mixed System | Relations Between All | simulator included
+UNI-universal-generator | Universal Mixed System | Universal Generator | simulator included
+UNI-universal-database | Universal Mixed System | Universal Database | simulator included
+UNI-universal-ai | Universal Mixed System | Universal Ai | simulator included
+UNI-honest-limits | Universal Mixed System | Honest Limits | simulator included
